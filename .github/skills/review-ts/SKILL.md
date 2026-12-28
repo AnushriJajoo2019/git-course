@@ -1,6 +1,7 @@
 ---
+name: review-ts
 description: 'Review a TypeScript file for strict typing and edge cases'
-agent: 'agent'
+disable-model-invocation: true
 ---
 Review `${input:file:TypeScript file path (for example src/sample.ts)}` with a focus on `${input:focus:Focus area (strict types, boundary cases, or readability)}`.
 
