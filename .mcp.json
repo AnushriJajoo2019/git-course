@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "ado": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@azure-devops/mcp",
+        "Sage200UKI",
+        "-d",
+        "core",
+        "work",
+        "work-items",
+        "repositories"
+      ],
+      "tools": ["*"]
+    }
+  }
+}
